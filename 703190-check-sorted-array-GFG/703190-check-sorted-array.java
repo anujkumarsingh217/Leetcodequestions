@@ -2,7 +2,7 @@ class Solution {
     public boolean isSorted(int[] arr) {
         // code here
         int n=arr.length;
-        for(int i=1;i<n-1;i++){
+        for(int i=1;i<n;i++){
             if(arr[i]>arr[i-1]){
                 return true;
             }
