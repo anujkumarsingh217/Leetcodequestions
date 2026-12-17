@@ -1,12 +1,13 @@
 class Solution {
     public boolean isSorted(int[] arr) {
         // code here
-        for(int i=1;i<arr.length;i++){
-            if (arr[i-1]>arr[i]){
-                return false;
+        int n=arr.length;
+        for(int i=1;i<n-1;i++){
+            if(arr[i]>arr[i-1]){
+                return true;
             }
         }
-        return true;
+        return false;
     }
 }
 
